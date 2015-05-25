@@ -1,0 +1,6 @@
+<b>Sharing some leisure browsing stuffs:</b><br>
+<br>
+1. This dude is really funny. He writes a lot of true shits and this poor guy happens to get death threats too. <br>
+Here is one article that was revealing a true story --> <b><a href="http://blastar.in/crawfraud/?p=651#sthash.jxQA4feT.dpbs">click here</a></b>
+<br>
+Most of his posts were well-written too.
