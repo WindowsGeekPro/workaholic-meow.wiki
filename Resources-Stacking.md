@@ -1,4 +1,4 @@
-Stacking some resources:- <br>
+Stacking some resources:<a href="http://bnosac.be/images/activities/bnosac_courses_r.pdf">-</a> <br>
 <br>
 1. IIT-M stacked on Communication and Information theory, Wireless Networks, Statistical Signal processing <br>
 a. <a href="http://www.ee.iitm.ac.in/~skrishna/teaching.html">Problem Sets</a><br>
