@@ -7,3 +7,5 @@ Most of his posts were well-written too.<br><br>
 2. <a href="http://www.livinginternet.com/w/wi_mosaic.htm">Mosaic - An old global web browser</a><br>
 <br>
 3. <a href="http://www.mit.edu/hacker/hacker.html">The Hacker Crackdown: Law And Disorder On The Electronic Frontier</a><br>
+<br>
+4. <a href="http://alexbowe.com/failing-at-google-interviews/">Failing at Google Interviews</a><br>
