@@ -9,3 +9,5 @@ c. <a href="http://www.ee.iitm.ac.in/~skrishna/presentations.html">Presentations
 [1] <a href="http://www.cl.cam.ac.uk/teaching/1011/SecurityI/">Security-I</a><br>
 [2] <a href="http://www.cl.cam.ac.uk/teaching/1011/SecurityII/">Security-II</a><br>
 [3] <a href="http://www.cl.cam.ac.uk/teaching/1011/R08/">Forensic Signal Analysis</a><br>
+<br>
+3. <a href="http://docs.oracle.com/html/B13831_01/toc.htm">Oracle® Database Platform Guide - 10g Release 1 (10.1) for 64-Bit Windows</a><br>
