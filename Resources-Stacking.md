@@ -17,3 +17,6 @@ c. <a href="http://www.ee.iitm.ac.in/~skrishna/presentations.html">Presentations
 5. Oracle VirtualBox -- <a href="https://www.virtualbox.org/wiki/Documentation">RTFM</a><br>
 <br>
 6. IBM Mainframes -- <a href="http://ibmmainframes.com/manuals.php">RTFM</a><br>
+<br>
+7. <a href="https://docs.oracle.com/cd/E17076_04/html/installation/index.html">Berkeley DB</a><br>
+<br>
